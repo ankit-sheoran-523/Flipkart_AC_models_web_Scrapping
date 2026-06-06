@@ -1,0 +1,105 @@
+Company,Model_year,Size(Ton),Power_Efficiency,AC_type,Technology,New_Price(₹),Old_Price(₹),Discount(%),Assured,Rating,No_Rating,Reviews,Annual_Power_Usage(KWh),Room_size(sqft),Specs
+Lloyd,2026,1.5,3 Star,Split,Inverter,33490,56990.0,41.0,False,4.1,21438.0,2262.0,831.01,111 - 150,None
+Lloyd,2026,1.5,5 Star,Split,Inverter,42990,67990.0,36.0,True,4.1,12219.0,1403.0,646.32,111 - 150,Wi-fi
+Samsung,2026,1.5,4 Star,Split,Inverter,39990,82990.0,51.0,True,4.1,6858.0,636.0,713.57,111 - 150,"AI, Wi-fi"
+Godrej,2026,1.5,3 Star,Split,Inverter,31490,44300.0,28.0,False,4.0,23596.0,1872.0,846.37,111 - 150,None
+MarQ,2026,1.0,3 Star,Split,Inverter,22990,47999.0,52.0,True,4.2,45567.0,5643.0,594.03,90 or below,"Convertible, Turbo Cool"
+Hisense,2026,1.5,3 Star,Split,Inverter,25990,43000.0,39.0,False,3.9,1803.0,316.0,782.29,111 - 150,None
+Lloyd,2026,1.5,4 Star,Split,Inverter,38490,61990.0,37.0,True,4.1,1458.0,210.0,752.22,111 - 150,None
+Godrej,2026,1.5,4 Star,Split,Inverter,32990,50600.0,34.0,True,4.0,11538.0,866.0,728.31,111 - 150,"Convertible, Ai"
+Daikin,2026,0.9,2 Star,Split,Fixed Speed,25490,36600.0,30.0,True,4.2,26.0,3.0,582.13,90 or below,ai
+realme,2026,1.5,5 Star,Split,Inverter,31990,59999.0,46.0,True,4.2,4636.0,614.0,,111 - 150,Wi-fi
+Whirlpool,2026,1.5,3 Star,Split,Inverter,32240,57150.0,43.0,False,4.1,30274.0,3561.0,858.22,111 - 150,None
+Hisense,2026,2.0,3 Star,Split,Inverter,32990,56000.0,41.0,False,3.8,85.0,11.0,1073.79,151 - 200,None
+Lloyd,2026,1.5,3 Star,Split,Inverter,34490,57990.0,40.0,False,4.1,21438.0,2262.0,831.01,111 - 150,Wi-fi
+Lloyd,2026,2.0,3 Star,Split,Inverter,45990,72990.0,36.0,False,3.8,778.0,68.0,1109.55,151 - 200,None
+Lloyd,2026,1.5,5 Star,Split,Inverter,41990,66990.0,37.0,False,4.1,12219.0,1403.0,646.32,111 - 150,None
+Lloyd,2026,1.0,5 Star,Split,Inverter,36990,58990.0,37.0,False,4.0,1364.0,114.0,471.53,90 or below,None
+MarQ,2026,1.5,5 Star,Split,Inverter,29990,58999.0,49.0,True,4.2,30770.0,3792.0,656.35,111 - 150,"Convertible, Turbo Cool"
+Haier,2026,1.0,3 Star,Split,Inverter,28990,45000.0,35.0,True,4.0,3644.0,317.0,560.41,90 or below,ai
+CARRIER,2026,1.5,3 Star,Split,Inverter,34490,65500.0,47.0,True,4.2,38964.0,4737.0,854.39,111 - 150,"AI, Convertible, Smart"
+Godrej,2026,1.0,3 Star,Split,Inverter,29490,41600.0,29.0,False,4.0,8594.0,743.0,607.6,90 or below,None
+Blue,2026,1.5,3 Star,Split,Inverter,36490,60000.0,39.0,False,4.1,27855.0,2339.0,918.45,111 - 150,None
+Voltas,2026,1.5,3 Star,Split,Inverter,33990,60990.0,44.0,True,4.2,85699.0,7258.0,900.94,111 - 150,None
+MarQ,2025,1.5,5 Star,Split,Inverter,28990,56199.0,48.0,True,4.2,30770.0,3792.0,781.88,111 - 150,"Convertible, Turbo Cool"
+Voltas,2025,1.0,3 Star,Split,Inverter,34090,53990.0,36.0,False,4.1,8947.0,937.0,599.28,90 or below,None
+Samsung,2026,1.0,3 Star,Split,Inverter,32490,67990.0,52.0,True,4.2,9145.0,956.0,585.36,90 or below,"AI, Wi-fi"
+Voltas,2026,1.5,3 Star,Split,Inverter,34990,60990.0,42.0,False,4.2,85699.0,7258.0,900.94,111 - 150,None
+Lloyd,2026,1.0,3 Star,Split,Inverter,30490,49990.0,39.0,False,4.0,5204.0,562.0,606.39,90 or below,None
+LG,2026,1.5,3 Star,Split,Dual Inverter,39990,74990.0,46.0,False,4.0,43659.0,4089.0,927.09,111 - 150,"AI, Convertible"
+Godrej,2025,1.5,5 Star,Split,Inverter,33990,50600.0,32.0,True,4.0,12920.0,1248.0,728.31,111 - 150,None
+Haier,2025,1.5,4 Star,Split,Inverter,35490,67600.0,47.0,True,4.1,1468.0,155.0,913.0,111 - 150,"ai, Wi-fi"
+CARRIER,2026,1.5,3 Star,Split,Inverter,36490,65500.0,44.0,True,4.2,38964.0,4737.0,854.39,111 - 150,None
+Samsung,2025,1.5,3 Star,Split,Inverter,31990,56990.0,43.0,True,4.1,37789.0,3446.0,852.47,111 - 150,"Wi-fi, AI, Convertible"
+Samsung,2025,1.0,3 Star,Split,Inverter,25990,53490.0,51.0,True,4.2,9145.0,956.0,626.62,90 or below,Convertible
+Voltas,2025,1.5,3 Star,Split,Inverter,31490,59790.0,47.0,True,4.2,85699.0,7258.0,975.26,111 - 150,None
+Blue,2026,1.5,4 Star,Split,Inverter,40490,68000.0,40.0,False,4.1,1089.0,113.0,783.33,111 - 150,Wi-fi
+Haier,2026,1.0,5 Star,Split,Inverter,36990,62900.0,41.0,False,3.8,667.0,85.0,465.89,90 or below,"ai, Wi-fi"
+Haier,2025,1.5,5 Star,Split,Inverter,38000,71000.0,46.0,False,4.1,3462.0,382.0,714.29,111 - 150,"ai, Convertible, Convertible"
+Lloyd,2025,1.5,5 Star,Split,Inverter,38490,61990.0,37.0,True,4.1,12219.0,1403.0,715.07,111 - 150,None
+Godrej,2026,1.0,3 Star,Split,Inverter,28980,41600.0,30.0,False,4.0,8594.0,743.0,607.6,90 or below,None
+MarQ,2026,2.0,3 Star,Split,Inverter,33990,63999.0,46.0,True,4.2,1516.0,170.0,1780.0,151 - 200,"Convertible, Turbo Cool"
+LG,2026,1.5,3 Star,Split,Inverter,37290,72190.0,48.0,False,4.0,43659.0,4089.0,769.55,111 - 150,"Smart, Wi-fi"
+ONIDA,2025,1.5,5 Star,Split,Inverter,31490,43190.0,27.0,True,4.2,7427.0,881.0,767.34,111 - 150,Convertible
+Haier,2026,1.5,4 Star,Split,Inverter,39990,74600.0,46.0,True,4.1,1468.0,155.0,735.94,111 - 150,"ai, Wi-fi"
+Blue,2026,1.0,3 Star,Split,Inverter,32490,49000.0,33.0,False,4.1,4910.0,445.0,621.1,90 or below,None
+Hisense,2026,1.0,3 Star,Split,Inverter,24990,38990.0,35.0,False,3.9,550.0,96.0,545.0,90 or below,None
+Daikin,2026,1.5,5 Star,Split,Inverter,48490,68200.0,28.0,True,4.3,17438.0,1553.0,678.92,111 - 150,ai
+Hitachi,2025,1.0,3 Star,Split,Inverter,31990,48900.0,34.0,False,3.9,2427.0,311.0,698.63,90 or below,None
+Daikin,2026,1.0,3 Star,Split,Inverter,31990,48500.0,34.0,True,4.1,5082.0,429.0,619.31,90 or below,ai
+CARRIER,2026,1.0,3 Star,Split,Inverter,33490,55500.0,39.0,True,4.2,13993.0,1634.0,604.99,90 or below,"AI, Wi-fi, Convertible, Wi-Fi"
+Voltas,2026,1.5,5 Star,Window,Inverter,34999,47990.0,27.0,True,4.3,8662.0,902.0,1046.98,111 - 150,None
+TCL,2026,1.5,3 Star,Split,Inverter,30990,50991.0,39.0,True,4.1,1600.0,189.0,842.84,111 - 150,Convertible
+LG,2025,1.5,5 Star,Split,Dual Inverter,43990,78990.0,44.0,False,4.1,46983.0,4324.0,744.75,111 - 150,"AI, Convertible"
+Hitachi,2025,1.5,3 Star,Split,Inverter,31490,57400.0,45.0,True,4.0,10480.0,1255.0,,111 - 150,None
+MOTOROLA,2026,1.5,5 Star,Split,Inverter,36990,62999.0,41.0,True,4.2,1908.0,296.0,656.35,111 - 150,Wi-fi
+IFB,2026,1.5,5 Star,Split,Inverter,41990,74990.0,44.0,True,4.2,16270.0,1695.0,644.41,111 - 150,None
+Godrej,2024,1.5,5 Star,Split,Inverter,34990,50600.0,30.0,True,4.0,12920.0,1248.0,736.11,111 - 150,None
+Voltas,2026,1.0,5 Star,Split,Inverter,40490,62990.0,35.0,False,4.1,2413.0,266.0,470.35,90 or below,None
+Blue,2025,1.5,3 Star,Split,Inverter,32990,56400.0,41.0,True,4.1,27855.0,2339.0,1006.84,111 - 150,None
+Panasonic,2026,2.0,3 Star,Split,Inverter,53990,66500.0,18.0,True,4.2,1008.0,91.0,1153.74,151 - 200,"Wi-fi, Smart, AI"
+ONIDA,2025,1.0,3 Star,Split,Inverter,24990,44190.0,43.0,True,4.2,9153.0,1252.0,649.78,90 or below,Convertible
+Lloyd,2025,1.0,3 Star,Split,Inverter,28990,45990.0,36.0,True,4.0,5204.0,562.0,698.49,90 or below,None
+Blue,2026,1.0,5 Star,Split,Inverter,37990,62000.0,38.0,True,4.1,2738.0,263.0,495.16,90 or below,Wi-fi
+Kenstar,2026,1.0,3 Star,Split,Inverter,26799,48999.0,45.0,True,4.3,48.0,3.0,611.13,90 or below,Convertible
+IFB,2026,1.0,3 Star,Split,Inverter,30990,50990.0,39.0,False,4.1,2638.0,238.0,596.65,90 or below,None
+Thomson,2023,1.0,2 Star,Split,Fixed Speed,36998,36998.0,0.0,True,4.0,120.0,13.0,732.3,90 or below,None
+Godrej,2023,1.5,5 Star,Split,Inverter,38650,60500.0,36.0,False,4.0,12920.0,1248.0,765.86,111 - 150,None
+Godrej,2022,1.5,5 Star,Split,Inverter,38500,56500.0,31.0,False,4.0,12920.0,1248.0,765.86,111 - 150,None
+Lloyd,2025,1.5,3 Star,Split,Inverter,37480,59990.0,37.0,False,4.1,21438.0,2262.0,989.8,111 - 150,None
+Lloyd,2026,1.5,3 Star,Window,Fixed Speed,30890,50990.0,39.0,False,4.1,3391.0,360.0,1093.04,111 - 150,None
+Blue,2026,1.5,3 Star,Window,Fixed Speed,33490,42000.0,20.0,False,4.2,1983.0,183.0,1127.1,111 - 150,None
+Panasonic,2024,1.0,5 Star,Split,Inverter,39000,54100.0,27.0,True,4.2,4254.0,460.0,524.08,90 or below,Wi-fi
+CARRIER,2026,1.0,5 Star,Split,Inverter,41990,67300.0,37.0,True,4.1,4854.0,747.0,536.2,90 or below,"AI, Wi-fi, Convertible"
+ONIDA,2026,1.5,3 Star,Split,Inverter,30990,46990.0,34.0,True,4.1,15719.0,1836.0,841.86,111 - 150,Convertible
+LG,2026,1.5,3 Star,Window,Dual Inverter,38940,69990.0,44.0,False,4.1,4781.0,453.0,1070.79,111 - 150,Convertible
+Voltas,2025,1.5,3 Star,Split,Inverter,32999,68990.0,52.0,True,4.2,85699.0,7258.0,1037.79,111 - 150,None
+Blue,2023,1.0,3 Star,Split,Inverter,39990,51500.0,22.0,False,4.1,4910.0,445.0,705.78,90 or below,None
+Blue,2023,1.0,5 Star,Split,Inverter,58000,58000.0,0.0,False,4.1,2738.0,263.0,517.83,90 or below,None
+Whirlpool,2026,1.0,3 Star,Split,Inverter,28490,53990.0,47.0,False,4.1,10810.0,1227.0,594.03,90 or below,None
+Godrej,2025,2.0,3 Star,Split,Inverter,37990,56200.0,32.0,True,3.9,2244.0,147.0,1181.02,151 - 200,"AI, Convertible"
+Lloyd,2025,1.0,5 Star,Split,Inverter,32990,52990.0,37.0,True,4.0,1364.0,114.0,533.89,90 or below,None
+CARRIER,2026,1.5,3 Star,Window,Fixed Speed,31499,45090.0,30.0,True,4.3,2649.0,298.0,1131.74,111 - 150,None
+Godrej,2025,1.5,3 Star,Split,Inverter,29490,45900.0,35.0,True,4.0,23596.0,1872.0,983.99,111 - 150,"AI, Convertible"
+Voltas,2026,1.5,3 Star,Split,Inverter,32990,54990.0,40.0,False,4.2,85699.0,7258.0,918.84,111 - 150,None
+Whirlpool,2025,1.5,3 Star,Split,Inverter,30490,40595.0,24.0,True,4.1,30274.0,3561.0,974.23,111 - 150,None
+Lloyd,2024,1.0,3 Star,Split,Inverter,29448,50329.0,41.0,False,4.0,5204.0,562.0,700.06,90 or below,None
+Daikin,2026,1.5,3 Star,Split,Inverter,37990,56100.0,32.0,True,4.2,26011.0,2074.0,880.1,111 - 150,ai
+CARRIER,2026,2.0,3 Star,Split,Inverter,49990,78500.0,36.0,True,4.2,4339.0,507.0,1068.29,151 - 200,"AI, Wi-fi, Convertible"
+Voltas,2025,1.5,5 Star,Split,Inverter,38990,69990.0,44.0,True,4.2,41844.0,3885.0,751.28,111 - 150,None
+Haier,2025,1.5,5 Star,Split,Inverter,43400,80100.0,45.0,True,4.1,3462.0,382.0,836.95,111 - 150,"ai, Wi-fi"
+Panasonic,2026,1.0,3 Star,Split,Inverter,35990,47500.0,24.0,False,4.2,5464.0,623.0,593.89,90 or below,"Wi-fi, Smart, AI"
+MarQ,2025,1.5,3 Star,Split,Inverter,24990,47899.0,47.0,True,4.2,51047.0,6518.0,953.67,111 - 150,"Convertible, Turbo Cool"
+LG,2026,2.0,3 Star,Split,Dual Inverter,55990,91690.0,38.0,False,4.1,1584.0,118.0,1102.04,151 - 200,"AI, Convertible"
+LG,2025,1.0,5 Star,Split,Dual Inverter,36990,69990.0,47.0,True,4.2,7617.0,797.0,515.84,90 or below,"AI, AI, Convertible"
+Voltas,2026,1.0,2 Star,Window,Inverter,26999,32999.0,18.0,True,3.8,115.0,14.0,774.11,90 or below,None
+Voltas,2026,1.5,3 Star,Split,Inverter,33959,64990.0,47.0,False,4.2,85699.0,7258.0,918.84,111 - 150,None
+Lloyd,2024,1.5,5 Star,Split,Inverter,45400,72990.0,37.0,True,4.1,12219.0,1403.0,795.19,111 - 150,None
+Lloyd,2025,1.5,5 Star,Split,Inverter,43990,66990.0,34.0,True,4.1,12219.0,1403.0,795.19,111 - 150,"Convertible, Smart, Ai"
+MITSUBISHI,2025,2.1,4 Star,Split,Inverter,77990,97900.0,20.0,True,0.0,0.0,0.0,1235.4,,Wi-fi
+Lloyd,2023,2.0,3 Star,Split,Inverter,73766,77990.0,5.0,False,3.8,778.0,68.0,1261.37,151 - 200,None
+Voltas,2026,1.5,3 Star,Split,Inverter,35999,66990.0,46.0,True,4.2,85699.0,7258.0,918.84,111 - 150,Wi-fi
+Voltas,2026,1.0,3 Star,Split,Inverter,29990,53990.0,44.0,True,4.1,8947.0,937.0,599.28,90 or below,None
+Lloyd,2026,2.0,5 Star,Split,Inverter,56790,86990.0,34.0,False,3.8,500.0,46.0,807.66,151 - 200,None
+Midea,2026,1.0,3 Star,Split,Inverter,29990,50500.0,40.0,True,4.3,25302.0,3983.0,604.99,90 or below,"AI, Wi-fi, Convertible"
+Blue,2023,1.5,3 Star,Split,Inverter,37858,61250.0,38.0,False,4.1,27855.0,2339.0,1026.46,111 - 150,None
